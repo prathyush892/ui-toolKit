@@ -1,0 +1,68 @@
+.main {
+  overflow-y: auto;
+  height: calc(100vh - var(--header-h));
+  background: var(--bg);
+}
+.mainFull {
+  grid-column: 1 / -1;
+}
+
+/* Skeleton */
+.skeleton {
+  padding: 32px 36px;
+  animation: fadeIn 0.3s ease;
+}
+.skelHead {
+  margin-bottom: 32px;
+}
+.skelTitle {
+  height: 28px;
+  width: 200px;
+  background: var(--bg-3);
+  border-radius: var(--r-sm);
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.skelTitle::after,
+.skelDesc::after,
+.skelCardHead::after,
+.skelCardBody::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+  animation: shimmer 1.4s ease infinite;
+}
+.skelDesc {
+  height: 14px;
+  width: 380px;
+  max-width: 90%;
+  background: var(--bg-3);
+  border-radius: var(--r-sm);
+  position: relative;
+  overflow: hidden;
+}
+.skelGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 20px;
+}
+.skelCard {
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.skelCardHead {
+  height: 50px;
+  background: var(--bg-3);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.skelCardBody {
+  height: 180px;
+  background: var(--bg-2);
+  position: relative;
+  overflow: hidden;
+}
